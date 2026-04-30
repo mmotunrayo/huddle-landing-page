@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Huddle Landing Page</title>
+  </head>
+  <body
+    class="bg-[url('./images/bg-mobile.svg')] md:bg-[url('./images/bg-desktop.svg')] bg-[#674baf] flex items-center justify-center min-h-screen gap-4 md:bg-top bg-no-repeat bg-cover bg-center w-full"
+  >
+    <section class="px-12 py-12">
+      <header class="md:w-full">
+        <img class="mb-10 md:mb-16" src="./images/logo.svg" alt="Huddle Logo" />
+      </header>
+
+      <section
+        class="flex flex-col justify-center items-center gap-12 md:flex-row md:w-full"
+      >
+        <img
+          src="./images/illustration-mockups.svg"
+          alt="illustration Mockups"
+        />
+
+        <div class="max-w-[450px] flex flex-col items-center md:items-start">
+          <h2
+            class="font-['Open_Sans'] text-2xl text-center text-white font-semibold mb-8 md:text-4xl md:text-start"
+          >
+            Build The Community<br />
+            Your Fans Will Love
+          </h2>
+          <p
+            class="font-['Poppins'] text-center text-sm text-white mb-6 md:text-start"
+          >
+            Huddle re-imagines the way we build communities. You have a voice,
+            but so does your audience. Create connections with your users as you
+            engage in genuine discussion.
+          </p>
+
+          <button
+            class="font-['Poppins'] bg-[#e882e8] text-[#674baf] font-medium bg-white px-8 py-4 w-1/2 shadow-lg rounded-full cursor-pointer hover:bg-[#e882e8] hover:text-white"
+          >
+            Register
+          </button>
+        </div>
+      </section>
+
+      <footer
+        class="flex justify-center mt-12 md:justify-end md:mt-8 gap-4 md:w-full"
+      >
+        <img
+          class="w-8 cursor-pointer invert brightness-0 hover:brightness-100 hover:invert-0"
+          src="./images/logo-facebook.svg"
+          alt="Facebook Logo"
+        />
+        <img
+          class="w-8 cursor-pointer invert brightness-0 hover:brightness-100 hover:invert-0"
+          src="./images/logo-twitter.svg"
+          alt="Twitter Logo"
+        />
+        <img
+          class="w-8 cursor-pointer invert brightness-0 hover:brightness-100 hover:invert-0"
+          src="./images/logo-instagram.svg"
+          alt="Instagram Logo"
+        />
+      </footer>
+    </section>
+  </body>
+</html>
